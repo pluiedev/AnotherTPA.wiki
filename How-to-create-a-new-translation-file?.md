@@ -1,10 +1,18 @@
-In AnotherTPA, we support server admins to customize the plugin's display.
+In AnotherTPA, we support server admins to customize the plugin's message display.
 
 Just open the config.yml in *your server's folder*/plugins/AnotherTPA,
 
 add **under** the cooldown section, add a "lang" section.
 
-and here's the list of customizable messages under the lang section:
+and add the following pairs below like this: 
+
+```yml
+anothertpa:
+    lang:
+        no-pending-request: blahblahblah
+```
+etc.
+
 
 ***
 
@@ -25,3 +33,11 @@ and here's the list of customizable messages under the lang section:
 **request-1** (Displays when the player recieves a TP request, message 1, indicating the player got a TP request)
 
 **request-2** (Displays when the player recieves a TP request, message 2, telling how to respond to the request)
+
+**request-success** (Displays when the user successfully send the request)
+
+**accept-after-info** (Displays when the user accepted a request)
+
+**deny-after-info** (Displays when the user denied a request)
+
+**self-tp** (Displays when the user wanted to teleport to himself)
