@@ -1,43 +1,13 @@
-In AnotherTPA, we support server admins to customize the plugin's message display.
+### If you are trying to change the language of the plugin:
+Open the config.yml located in *your-server-folder*/plugins/AnotherTPA,
 
-Just open the config.yml in *your server's folder*/plugins/AnotherTPA,
+change the **lang** attribute to one of these supported languages below:
+- **en_us**: English
+- **zh_cn**: Simplified Chinese
 
-add **under** the cooldown section, add a "lang" section.
+### If the language you want to use is not on above:
+Fork this repo and send me a PR with the translation file.
 
-and add the following pairs below like this: 
+The translation file should be named: i18n_*your-language*.properties
 
-```yml
-anothertpa:
-    lang:
-        no-pending-request: blahblahblah
-```
-etc.
-
-
-***
-
-**no-pending-request** (Displays when you don't have any pending request)
-
-**not-player** (Displays when the user is not a player, e.g. You can't use the commands using the console)
-
-**accepted** (Displays when the user's request got accepted)
-
-**denied** (Displays when the user's request got denied)
-
-**illegal-arguments** (Displays when someone used the command wrong)
-
-**not-online** (Displays when the user uses /atpa [player], and the [player] is not online/exist)
-
-**request-full** (Displays when the user's target already have a pending request)
-
-**request-1** (Displays when the player recieves a TP request, message 1, indicating the player got a TP request)
-
-**request-2** (Displays when the player recieves a TP request, message 2, telling how to respond to the request)
-
-**request-success** (Displays when the user successfully send the request)
-
-**accept-after-info** (Displays when the user accepted a request)
-
-**deny-after-info** (Displays when the user denied a request)
-
-**self-tp** (Displays when the user wanted to teleport to himself)
+(e.g. German: i18n_de_properties)
